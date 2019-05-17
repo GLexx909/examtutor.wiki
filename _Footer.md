@@ -1,1 +1,1 @@
-![](https://downloader.disk.yandex.ru/preview/734060cf766b95bc201f07f2d1abd89878c7b93508bda4f99ae0c5cc2336cf29/5c991fad/TMlOEkPm-L40Kwx-Ac5DGS8HeUq2D5DSEj6o0M4RjDOH9TYJe91JXqJlMvCrIbUq3VPqn1wL-9uXunuyKssqnQ%3D%3D?uid=0&filename=ExamtutorER.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&size=2048x2048)
+![](https://yadi.sk/i/z099lextRg2AUw)
