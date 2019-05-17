@@ -1,1 +1,1 @@
-![](https://yadi.sk/i/z099lextRg2AUw)
+![](https://downloader.disk.yandex.ru/preview/3afc6e3d0e75a2b26f02178964de2eb68af8f6d735fcbcf9b5753041765d98ff/5cdeaafc/wFururmvSX11-4TNQabpSg6-ouOfnXMW1Sbfxyg-sDNidmkSUhV_ZVQd52ybCiJL4XReiARP46PYDlrU3D-tEA%3D%3D?uid=0&filename=Examtutor_ER_diagram.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&size=2048x2048)
